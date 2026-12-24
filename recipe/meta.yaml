@@ -1,5 +1,5 @@
 {% set name = "amazon-braket-sdk" %}
-{% set version = "1.128.2" %}
+{% set version = "1.129.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 2d08ea15c83498e5949e08abe3027e66b0ecf6fd687590934e0a51ef2fe42101
+  sha256: 2c26cf3741b02a48025f549bb49ec6e64e95360e32759ed84131bd4979348595
 
 build:
   number: 0
@@ -25,7 +25,7 @@ requirements:
     - cloudpickle >=2.2.1
     - openpulse
     - openqasm3
-    - oqpy >=0.3.7,<0.4.dev0
+    - oqpy ~=0.3.7
     - amazon-braket-schemas >=1.30.0
     - amazon-braket-default-simulator >=1.32.0
     - backoff
